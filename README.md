@@ -116,7 +116,7 @@ SecureShield was developed to address this challenge by enabling automatic encry
 ## 👨‍💻 Team Members
 
 - Md. Emad Uddin Khan Sahabi
-- Tarek Ahmed
+- Tarek Ahmed Chowdhury
 - Fardin Rahman
 - Supervisor
 - Md. Amranul Haque
